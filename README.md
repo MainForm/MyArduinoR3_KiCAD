@@ -75,7 +75,7 @@ Arduino UNO R3의 공개 회로도를 참고하여 회로도 작성부터 PCB �
 
 ## 참고
 
-- [자작 Arduino 제작 과정 블로그](https://littlebitodd-developer.tistory.com/category/Project/%EC%9E%90%EC%9E%91%20Ardunio%20%EC%A0%9C%EC%9E%91) — 회로 분석부터 설계와 제작까지, 이 프로젝트를 진행한 과정을 정리한 기록입니다.
+- [자작 Arduino 제작 과정 블로그](https://littlebitodd-developer.tistory.com/category/Project/%EC%9E%90%EC%9E%91%20Ardunio%20%EC%A0%9C%EC%9E%91%28%EC%99%84%EB%A3%8C%29) — 회로 분석부터 설계와 제작까지, 이 프로젝트를 진행한 과정을 정리한 기록입니다.
 - [Arduino UNO Rev3 하드웨어 문서](https://docs.arduino.cc/hardware/uno-rev3/)
 - [KiCad 공식 문서](https://docs.kicad.org/)
 
